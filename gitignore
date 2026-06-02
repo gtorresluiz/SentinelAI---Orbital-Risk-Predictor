@@ -1,0 +1,61 @@
+# ── Ambiente Python ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Ambientes virtuais ───────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Variáveis de ambiente ────────────────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Modelos treinados (opicional — descomente se não quiser versionar)
+# models/*.pkl
+
+# ── Dados brutos grandes (descomente se o CSV for muito grande)
+# data/*.csv
+
+# ── Sistema operacional ──────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# ── IDEs e editores ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Streamlit ────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Logs e temporários ───────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.cache
+.pytest_cache/
+.mypy_cache/
