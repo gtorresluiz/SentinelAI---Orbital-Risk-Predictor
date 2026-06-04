@@ -440,7 +440,7 @@ jupyter>=1.0
 
 ## 👥 Equipe
 
-Desenvolvido como projeto final da disciplina **Generative AI For Engineering (GAIE)** — FIAP
+Desenvolvido como projeto da disciplina **Generative AI For Engineering** — FIAP
 
 | Nome | RM |
 |---|---|
